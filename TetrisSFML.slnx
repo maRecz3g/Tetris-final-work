@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tetris SFML.vcxproj" Id="0a3a10c0-9d33-4759-ba5b-774d7db6cde0" />
+</Solution>
